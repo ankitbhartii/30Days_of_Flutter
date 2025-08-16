@@ -6,8 +6,14 @@ class HomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
  return MaterialApp(
-      home: Material(
-        child: Center(
+      home: Scaffold(
+        appBar: AppBar(
+          title: Text(
+            "Catalog App",
+          
+          ),
+        ),
+        body: Center(
           child: Container(
             child: Text("Welcome to $days days of Flutter by $name"),
           ),
